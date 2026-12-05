@@ -226,7 +226,7 @@ form label {
 }
 
 #JJKhero {
-    background-image: url("images/JJK1.jpg");
+    background-image: url("JJK1.jpg");
 }
 
 #bleachhero {
@@ -239,7 +239,7 @@ form label {
 }
 
 #JJKhero2 {
-    background-image: url("images/JJK2.jpg");
+    background-image: url("JJK2.jpg");
     width: 100%;
     aspect-ratio: 1200 / 820;
     background-size: contain;
@@ -248,7 +248,7 @@ form label {
 }
 
 #JJKhero3 {
-    background-image: url("images/JJK3.jpg");
+    background-image: url("JJK3.jpg");
     width: 100%;
     aspect-ratio: 1200 / 820;
     background-size: contain;
@@ -257,7 +257,7 @@ form label {
 }
 
 #JJKhero4 {
-    background-image: url("images/JJK4.jpg");
+    background-image: url("JJK4.jpg");
     width: 100%;
     aspect-ratio: 1200 / 820;
     background-size: contain;
@@ -266,7 +266,7 @@ form label {
 }
 
 #animestudios {
-    background-image: url("images/animation-studios.jpg");
+    background-image: url("animation-studios.jpg");
     width: 100%;
     aspect-ratio: 1501 / 1019;
     background-size: contain;
